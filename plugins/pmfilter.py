@@ -2046,7 +2046,7 @@ async def cb_handler(client: Client, query: CallbackQuery):
             InlineKeyboardButton('• ᴜᴘᴅᴀᴛᴇs •', url="t.me/AlluTvSerials")
        ],[
             InlineKeyboardButton('• Support •', url="https://t.me/AllMalayalamSupportGroup"),
-            InlineKeyboardButton('• 18+ ᴍᴏᴠɪᴇ •', url="https://t.me/+75bJ7P63RAtiMjJl")
+            InlineKeyboardButton('• 18+ ᴍᴏᴠɪᴇ •', url="https://t.me/+oJPTD_27IVA1YjM1")
        ],[
             InlineKeyboardButton('• ᴀɴɪᴍᴇ •', url="https://t.me/AlluTvSerials")
        ],[ 
